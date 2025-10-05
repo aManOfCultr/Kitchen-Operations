@@ -20,23 +20,20 @@ class _SelectionChipState extends State<SelectionChip> {
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: widget.isSelected
           ? ShapeDecoration(
-              color: Color.fromARGB(225, 29, 25, 41),
+              color: Color.fromARGB(255, 29, 25, 41),
               shape: RoundedRectangleBorder(
                 side: BorderSide(
                   width: 1,
-                  color: Color.fromARGB(225, 208, 213, 221),
+                  color: Color.fromARGB(255, 208, 213, 221),
                 ),
                 borderRadius: BorderRadius.circular(100),
               ),
             )
           : ShapeDecoration(
-              color: Color.fromARGB(225, 247, 247, 248),
-              // color: themeChange.getThem()
-              //     ? AppThemeData.grey800
-              //     : AppThemeData.grey100,
+              color: Color.fromARGB(255, 247, 247, 248),
               shape: RoundedRectangleBorder(
                 side: BorderSide(
-                    width: 1, color: Color.fromARGB(225, 208, 213, 223)),
+                    width: 1, color: Color.fromARGB(255, 208, 213, 223)),
                 borderRadius: BorderRadius.circular(100),
               ),
             ),
@@ -45,7 +42,7 @@ class _SelectionChipState extends State<SelectionChip> {
         style: TextStyle(
           color: widget.isSelected ? Colors.white : Colors.black,
           fontSize: 16,
-          fontWeight: true ? FontWeight.w500 : FontWeight.w400,
+          fontWeight: widget.isSelected ? FontWeight.w500 : FontWeight.w400,
         ),
       ),
     );

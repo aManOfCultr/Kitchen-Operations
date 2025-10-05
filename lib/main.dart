@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:kitchenoperations/theme/theme.dart';
+import 'package:kitchenoperations/widgets/current_date_chip.dart';
+import 'package:kitchenoperations/widgets/order_info_card.dart';
 import 'package:kitchenoperations/widgets/selection_bar.dart';
-import 'package:kitchenoperations/widgets/selection_chip.dart';
 
 void main() {
   runApp(const MyApp());
@@ -55,6 +56,8 @@ class _MyHomePageState extends State<MyHomePage> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: <Widget>[
             SelectionBar(),
+            CurrentDateChip(),
+            OrderInfoCard(),
             const Text(
               'You have pushed the button this many times:',
             ),
