@@ -14,7 +14,7 @@ class _SelectionBarState extends State<SelectionBar> {
     return SingleChildScrollView(
       scrollDirection: Axis.horizontal,
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 25),
+        padding: const EdgeInsets.fromLTRB(12.5, 0, 12.5, 0),
         child: Row(
           children: <Widget>[
             SelectionChip(
